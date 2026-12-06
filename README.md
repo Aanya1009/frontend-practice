@@ -73,8 +73,64 @@ A student registration form created using HTML5 form elements.
 - HTML Tables
 - Semantic HTML
 
+
+### 4. Amazon Navbar
+
+An Amazon-inspired navigation bar created to practice HTML and CSS styling.
+
+**Features:**
+- Navigation bar layout
+- Amazon-inspired design
+- Element alignment and spacing
+- Header styling
+
+**Technology Used:**
+- HTML5
+- CSS3
+- CSS Box Model
+- Margin and Padding
+- Display Properties
+
+---
+
+### 5. Counter App
+
+An interactive counter application built using HTML, CSS, and JavaScript.
+
+**Features:**
+- Increment counter
+- Decrement counter
+- Reset counter
+- Increase count by 5
+- Change number color based on positive and negative values
+- Prevent counter from going below zero
+- Total click counter
+
+**Technology Used:**
+- HTML5
+- CSS3
+- JavaScript
+- DOM Manipulation
+- Event Listeners
+- JavaScript Functions
+- Conditional Statements
+
+---
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- HTML Forms
+- HTML Tables
+- CSS Box Model
+- DOM Manipulation
+- Event Handling
+
 ## Repository Structure
 
+```text
 frontend-practice/
 │
 ├── index.html
@@ -84,17 +140,33 @@ frontend-practice/
 ├── timetable/
 │   └── index.html
 │
-└── student-registration/
-    └── index.html
+├── student-registration/
+│   └── index.html
+│
+├── amazon-navbar/
+│   ├── index.html
+│   └── style.css
+│
+└── counter/
+    ├── index.html
+    ├── style.css
+    └── script.js
+```
 
 ## How to Run
-Open any project's `index.html` file in a web browser or run it using VS Code Live Server.
+
+1. Clone or download this repository.
+2. Open the project folder in VS Code.
+3. Open the respective project's 'index.html' file.
+4. Run it using a web browser or VS Code Live Server.
 
 ## Learning Goals
+
 This repository is part of my frontend development learning journey.
 
-I am practicing HTML fundamentals and building small projects to strengthen my understanding of web development. I will continue adding projects as I learn CSS, JavaScript, and modern frontend technologies.
+I am practicing HTML, CSS, and JavaScript fundamentals by building small projects and strengthening my understanding of frontend development. I will continue adding projects as I learn new concepts and technologies.
 
-# Author
-Aanya Pahwa
-GitHub: Aanya1009
+## Author
+
+**Aanya Pahwa**
+
